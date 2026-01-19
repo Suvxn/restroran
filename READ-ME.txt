@@ -1,0 +1,45 @@
+# 🍽️ Restoran - Bootstrap Restaurant Template
+
+---
+
+## 🎨 Project Overview
+A modern, elegant, and fully responsive restaurant website template designed and developed by **Suvan**. Perfect for restaurants, cafes, and food businesses looking to establish a strong online presence.
+
+---
+
+## 🚀 Features
+- Clean & modern design
+- Fully responsive layout
+- Bootstrap powered
+- Animated elements
+- Menu showcase
+- Booking form
+- Team & testimonials sections
+- Contact page
+
+---
+
+## 🛠️ Installation & Usage
+1. **Download or Clone this Repository**
+2. Open `index.html` in your browser
+3. Customize content, images, and styles as needed
+
+---
+
+## 📄 License
+[Your License Information Here]
+
+---
+
+## 👤 Author
+- **Suvan**
+- [Your Website or Contact Info Here]
+
+---
+
+## 💬 About
+Suvan is the creator and publisher of this free HTML template. For more information, visit [Your Website or Contact Info Here].
+
+---
+
+> ⭐ _If you like this template, feel free to share and give credit!_
