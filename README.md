@@ -2,9 +2,7 @@
 
 A beautiful, elegant, and fully responsive restaurant website template built with HTML, CSS, Bootstrap, and modern UI effects. Perfect for restaurants, cafes, bakeries, and food businesses that want a strong online presence.
 
-![Restoran Preview](https://img.shields.io/badge/Status-Ready%20to%20Use-success)
-![Bootstrap](https://img.shields.io/badge/Powered%20by-Bootstrap-blue)
-![Responsive](https://img.shields.io/badge/Layout-Responsive-brightgreen)
+
 
 ---
 
